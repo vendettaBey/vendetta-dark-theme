@@ -1,0 +1,38 @@
+{
+  "name": "vendetta-dark-theme",
+  "displayName": "Vendetta Dark",
+  "description": "An ultra-dark theme with soft, distinct colors perfect for long coding sessions. Features carefully crafted syntax highlighting for PHP and other languages.",
+  "version": "1.0.0",
+  "publisher": "vendettaBey",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark theme",
+    "black theme",
+    "ultra dark",
+    "php theme",
+    "soft colors",
+    "vendetta"
+  ],
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vendettaBey/vendetta-dark-theme.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Vendetta Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vendetta-dark-color-theme.json"
+      }
+    ]
+  }
+}
