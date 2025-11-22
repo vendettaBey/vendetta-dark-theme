@@ -18,6 +18,7 @@
     "soft colors",
     "vendetta"
   ],
+  "icon": "vLogo.png",
   "galleryBanner": {
     "color": "#000000",
     "theme": "dark"

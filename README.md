@@ -72,7 +72,15 @@ Clean and modern look with excellent readability.
 
 ## Feedback
 
-Found a bug or have a suggestion? Please open an issue on [GitHub](https://github.com/vendetta/vendetta-dark-theme/issues).
+Found a bug or have a suggestion? Please open an issue on [GitHub](https://github.com/vendettaBey/vendetta-dark-theme/issues).
+
+## Support
+
+If you enjoy this theme and want to support its development, you can buy me a coffee! ☕
+
+<a href="https://buymeacoffee.com/vendettabey" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
+Your support helps me create more awesome themes and tools! 🙏
 
 ## License
 
